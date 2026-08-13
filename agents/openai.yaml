@@ -1,0 +1,5 @@
+interface:
+  display_name: "CSCI 与国军标文档"
+  short_description: "依据受控证据编制、修订和审查 CSCI 国军标软件文档"
+  default_prompt: "Use $generating-csci-military-documents to draft a traceable CSCI software document from my supplied standards, project evidence, and DOCX template."
+
